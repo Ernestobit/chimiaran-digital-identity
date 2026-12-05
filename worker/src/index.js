@@ -107,6 +107,11 @@ export default {
         return json({ ok: true, service: "chimiaran-identity-api" });
       }
 
+      if (url.pathname === "/api/health/db" && request.method === "GET") {
+        const check = await env.DB.prepare("SELECT 1 AS connected").first();
+        return json({ ok: true, database: check?.connected === 1 ? "connected" : "unknown" });
+      }
+
       const publicMatch = url.pathname.match(/^\/api\/public\/([a-z0-9-]+)\/([a-z0-9-]+)$/);
       if (publicMatch && request.method === "GET") {
         return publicProfile(env, publicMatch[1], publicMatch[2]);
