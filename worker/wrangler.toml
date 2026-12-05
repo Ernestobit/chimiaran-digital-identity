@@ -1,0 +1,9 @@
+name = "chimiaran-identity-api"
+main = "src/index.js"
+compatibility_date = "2026-12-05"
+
+# پس از ساخت D1 در Cloudflare، شناسه دیتابیس را اینجا قرار دهید.
+[[d1_databases]]
+binding = "DB"
+database_name = "chimiaran-identity"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
