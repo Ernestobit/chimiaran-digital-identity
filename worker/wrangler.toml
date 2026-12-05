@@ -2,8 +2,8 @@ name = "chimiaran-identity-api"
 main = "src/index.js"
 compatibility_date = "2026-12-05"
 
-# پس از ساخت D1 در Cloudflare، شناسه دیتابیس را اینجا قرار دهید.
+# اتصال Worker به دیتابیس اصلی D1
 [[d1_databases]]
 binding = "DB"
 database_name = "chimiaran-identity"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "6b60f486-4973-423c-87bc-07c28ad4f301"
