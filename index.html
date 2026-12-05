@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hamid Reza Moghimi | Chimiaran</title>
+<style>
+:root{--navy:#12344a;--blue:#1d5878;--orange:#f28c28;--ink:#203342;--muted:#667987}
+*{box-sizing:border-box}body{margin:0;padding:24px 14px;background:#f1f5f7;color:var(--ink);font-family:Tahoma,Arial,sans-serif}
+.card{max-width:440px;margin:auto;background:#fff;border-radius:25px;overflow:hidden;box-shadow:0 16px 48px #102f441c}
+.hero{background:linear-gradient(145deg,var(--navy),var(--blue));color:white;text-align:center;padding:27px 22px 24px}
+.logo{font-size:23px;font-weight:bold;letter-spacing:2px;direction:ltr}.sub{font-size:9px;letter-spacing:2px;color:#c6d9e4;margin-top:5px;direction:ltr}
+.rule{height:3px;width:42px;background:var(--orange);margin:17px auto}
+.avatar{width:120px;height:120px;border-radius:50%;border:4px solid white;display:grid;place-items:center;margin:auto;background:#e8eff3;color:var(--navy);font-size:34px;font-weight:bold}
+h1{font-size:21px;margin:14px 0 7px;direction:ltr}.role{font-size:14px;color:#dce8ee;direction:ltr}
+.tag{display:inline-block;margin-top:15px;border:1px solid #9ac5b2;color:#e0f6e9;border-radius:30px;padding:7px 12px;font-size:11px}
+.body{padding:22px}.heading{font-size:14px;margin:0 0 13px}.intro{font-size:13px;line-height:2;color:var(--muted);margin:0 0 22px}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:10px}.link{border:1px solid #e4ebef;border-radius:13px;padding:13px 10px;text-decoration:none;color:var(--ink);font-size:12px;min-width:0}.link b{display:block;margin-bottom:6px}.link span{display:block;direction:ltr;text-align:right;font-size:10px;color:var(--muted);overflow-wrap:anywhere}
+.save{display:block;background:var(--orange);color:#182f3e;text-decoration:none;text-align:center;padding:14px;border-radius:13px;margin-top:12px;font-size:13px;font-weight:bold}
+.verify{margin-top:19px;padding:14px;border:1px solid #f0d7b4;background:#fff9ef;border-radius:13px}.verify b{font-size:12px;color:#8b581d}.verify p{font-size:11px;line-height:1.9;color:#7a684e;margin:7px 0 0}
+.footer{text-align:center;background:#f8fafb;padding:14px;color:#82919b;font-size:10px;line-height:1.9}
+</style></head>
+<body><main class="card">
+<header class="hero"><div class="logo">CHIMIARAN</div><div class="sub">PVC STABILIZERS &amp; POLYMER ADDITIVES</div><div class="rule"></div>
+<div class="avatar" aria-label="Profile photo placeholder">HM</div>
+<h1>Hamid Reza Moghimi</h1><div class="role">Marketing Supervisor</div><div class="tag">پروفایل سازمانی · نسخه نمایشی</div></header>
+<section class="body"><h2 class="heading">معرفی حرفه‌ای</h2>
+<p class="intro">مسئول بازاریابی در شرکت کیمیاران. این بخش در نسخه نهایی می‌تواند شامل معرفی کوتاه، حوزه‌های تخصصی و زمینه‌های همکاری باشد.</p>
+<h2 class="heading">راه‌های ارتباطی</h2><div class="links">
+<a class="link" href="tel:+989034773603"><b>☎ تماس تلفنی</b><span>+98 903 477 3603</span></a>
+<a class="link" href="mailto:Hr.moghimi75@gmail.com"><b>✉ ایمیل</b><span>Hr.moghimi75@gmail.com</span></a>
+<a class="link" href="https://chimiaran.com/" target="_blank" rel="noopener"><b>⌂ وب‌سایت کیمیاران</b><span>chimiaran.com</span></a>
+</div><a class="save" id="save" href="#">＋ افزودن به مخاطبین</a>
+<div class="verify"><b>ⓘ وضعیت اعتبار سازمانی</b><p>این نسخه صرفاً نمونه نمایشی است. تأیید رسمی سمت و وضعیت همکاری باید پس از استقرار سامانه، از سوی واحد مجاز شرکت انجام شود.</p></div>
+</section><footer class="footer">CHIMIARAN · DIGITAL CORPORATE IDENTITY<br>DEMO VERSION</footer></main>
+<script>
+document.getElementById('save').addEventListener('click',e=>{e.preventDefault();const v=['BEGIN:VCARD','VERSION:3.0','N:Moghimi;Hamid Reza;;;','FN:Hamid Reza Moghimi','ORG:Chimiaran','TITLE:Marketing Supervisor','TEL;TYPE=CELL:+989034773603','EMAIL:Hr.moghimi75@gmail.com','URL:https://chimiaran.com/','END:VCARD'].join('\r\n');const u=URL.createObjectURL(new Blob([v],{type:'text/vcard;charset=utf-8'}));const a=document.createElement('a');a.href=u;a.download='Hamid-Reza-Moghimi.vcf';a.click();URL.revokeObjectURL(u)});
+</script></body></html>
