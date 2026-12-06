@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 350" role="img" aria-labelledby="title">
+<title id="title">Chimiaran Co. — شرکت کیمیاران</title>
+<g fill="none" stroke-linecap="butt" stroke-width="18">
+<path d="M151 28C86 28 34 78 34 143s52 115 117 115" stroke="#294ea8"/>
+<path d="M185 29v229M185 143h76M261 29v83M261 143l55 33M261 143l55 8M261 143l55-18M261 143l55-44" stroke="#294ea8"/>
+<path d="M284 38c38 26 61 67 61 112 0 32-13 62-35 84" stroke="#f05223" stroke-dasharray="38 14"/>
+<path d="M185 258l-20 0M219 258l-10 0M253 258l-10 0" stroke="#f05223"/>
+</g>
+<text x="180" y="302" text-anchor="middle" fill="#294ea8" font-family="Georgia,serif" font-size="32">Chimiaran Co.</text>
+<text x="180" y="340" text-anchor="middle" fill="#294ea8" font-family="Tahoma,Arial,sans-serif" font-size="29">شرکت کیمیاران</text>
+</svg>
